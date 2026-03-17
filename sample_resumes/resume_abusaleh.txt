@@ -1,0 +1,29 @@
+Abu Saleh
+Email: abusaleh@gmail.com
+Phone: +1-555-123-4567
+
+OBJECTIVE
+Experienced software developer seeking a challenging role in backend development.
+
+EDUCATION
+Bachelor of Technology in Computer Science
+C.V. Raman Global University, 2028
+
+SKILLS
+Java, Spring Boot, SQL, MySQL, REST API, Git, Docker, Linux, Python, Data Structures, Algorithms
+
+EXPERIENCE
+Software Developer at TechCorp (2020 - 2023)
+- Developed REST APIs using Java and Spring Boot
+- Managed MySQL databases and wrote complex SQL queries
+- Implemented microservices architecture using Docker
+- Collaborated with team using Git version control
+
+Junior Developer at StartupXYZ (2019 - 2020)
+- Built backend services in Java
+- Worked with SQL databases
+- Participated in code reviews and agile sprints
+
+CERTIFICATIONS
+- Oracle Certified Java Programmer
+- AWS Cloud Practitioner

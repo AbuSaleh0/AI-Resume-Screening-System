@@ -1,0 +1,29 @@
+Shubham Kumar
+Email: shubham@gmail.com
+Phone: +1-555-987-6543
+
+OBJECTIVE
+Frontend developer passionate about creating beautiful user interfaces.
+
+EDUCATION
+Bachelor of Technology in Computer Science and Engineering
+C.V. Raman Global University, 2028
+
+SKILLS
+HTML, CSS, JavaScript, React, Angular, Node.js, Git, Figma, UI/UX Design, TypeScript
+
+EXPERIENCE
+Frontend Developer at WebStudio (2021 - 2023)
+- Built responsive web applications using React and Angular
+- Designed user interfaces with Figma
+- Implemented frontend features using JavaScript and TypeScript
+- Worked with Node.js for backend API integration
+
+Intern at DesignHub (2020 - 2021)
+- Created HTML/CSS templates for client websites
+- Learned React framework for single page applications
+- Assisted in UI/UX design projects
+
+CERTIFICATIONS
+- Google UX Design Certificate
+- Meta Frontend Developer Certificate
